@@ -24,6 +24,17 @@ function Projects() {
         <Row style={{ justifyContent: "center", paddingBottom: "10px" }}>
           <Col md={4} className="project-card">
             <ProjectCard
+              imgPath="https://images.unsplash.com/photo-1551650975-87deedd944c3?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1000&q=80"
+              isBlog={false}
+              title="FindMyBarber | GES Summit Entrepreneurship"
+              description="Built a location-based platform to connect users with verified barbers, streamlining appointment booking, reducing wait times, and enhancing local service accessibility. Developed during the GES Summit Entrepreneurship Cell at IIT Kharagpur (Dec 22 - Jan 23). The platform focuses on solving real-world problems in the local service industry through technology-driven solutions."
+              ghLink="https://github.com/mihiraj779"
+              // demoLink=""
+            />
+          </Col>
+
+          <Col md={4} className="project-card">
+            <ProjectCard
               imgPath={hotel}
               isBlog={false}
               title="HotelEase"

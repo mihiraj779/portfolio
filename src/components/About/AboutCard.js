@@ -8,12 +8,13 @@ function AboutCard() {
       <Card.Body>
         <blockquote className="blockquote mb-0">
           <p style={{ textAlign: "justify" }}>
-            Hello, I'm <span className="purple">Mihir Raj</span>, a final-year
-            student at <span className="purple"> IIT Kharagpur</span> diving
-            into the world of software engineering and problem-solving.
+            Hello, I'm <span className="purple">Mihir Raj</span>, an
+            Associate Software Engineer at <span className="purple"> Mareana Inc.</span> with a
+            Bachelor's degree from <span className="purple"> IIT Kharagpur (2024)</span>.
             Originating from the city of waterfalls, Ranchi,
-            Jharkhand, my journey includes gaining experience as a software
-            engineering intern at <span className="purple"> Honeywell</span>.{" "}
+            Jharkhand, my journey includes hands-on experience building robust
+            microservices and web applications across diverse domains including
+            pharmaceutical manufacturing, credit analysis, and industrial automation.{" "}
             <br />
             <br />
             Outside the tech realm, catch me :

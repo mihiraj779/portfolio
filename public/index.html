@@ -5,14 +5,89 @@
   <meta charset="utf-8" />
   <link rel="icon" href="%PUBLIC_URL%/favicon.png" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <meta name="theme-color" content="#000000" />
-  <meta name="description" content="Web site created using create-react-app" />
+  <meta name="theme-color" content="#623686" />
+  
+  <!-- Primary Meta Tags -->
+  <title>Mihir Raj - Associate Software Engineer | Portfolio</title>
+  <meta name="title" content="Mihir Raj - Associate Software Engineer | Portfolio" />
+  <meta name="description" content="Portfolio of Mihir Raj, Associate Software Engineer at Mareana Inc. Expert in full-stack development, microservices, FastAPI, React, Next.js, and modern web technologies. IIT Kharagpur graduate with 8.73 CGPA." />
+  <meta name="keywords" content="Mihir Raj, Software Engineer, Full Stack Developer, React, Python, FastAPI, Next.js, IIT Kharagpur, Mareana Inc, Portfolio, Microservices, Web Development" />
+  <meta name="author" content="Mihir Raj" />
+  <meta name="robots" content="index, follow" />
+
+  <!-- Open Graph / Facebook -->
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://mihirraj.dev/" />
+  <meta property="og:title" content="Mihir Raj - Associate Software Engineer | Portfolio" />
+  <meta property="og:description" content="Portfolio of Mihir Raj, Associate Software Engineer at Mareana Inc. Expert in full-stack development, microservices, and modern web technologies." />
+  <meta property="og:image" content="%PUBLIC_URL%/avatar.jpg" />
+
+  <!-- Twitter -->
+  <meta property="twitter:card" content="summary_large_image" />
+  <meta property="twitter:url" content="https://mihirraj.dev/" />
+  <meta property="twitter:title" content="Mihir Raj - Associate Software Engineer | Portfolio" />
+  <meta property="twitter:description" content="Portfolio of Mihir Raj, Associate Software Engineer at Mareana Inc. Expert in full-stack development, microservices, and modern web technologies." />
+  <meta property="twitter:image" content="%PUBLIC_URL%/avatar.jpg" />
+
+  <!-- LinkedIn -->
+  <meta property="og:site_name" content="Mihir Raj Portfolio" />
+  <meta property="og:locale" content="en_US" />
+
+  <!-- Performance and Security -->
+  <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+  <meta name="mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="default" />
+  <meta name="apple-mobile-web-app-title" content="Mihir Raj Portfolio" />
+
+  <!-- Preconnect to external resources -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+
+  <!-- Manifest -->
   <link rel="manifest" href="%PUBLIC_URL%/manifest.json" />
-  <title>Mihir Raj</title>
-  <meta name="description" content="Self Developed personal website build with React.js">
+  
+  <!-- Structured Data -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Mihir Raj",
+    "jobTitle": "Associate Software Engineer",
+    "worksFor": {
+      "@type": "Organization",
+      "name": "Mareana Inc."
+    },
+    "alumniOf": {
+      "@type": "EducationalOrganization", 
+      "name": "Indian Institute of Technology Kharagpur"
+    },
+    "url": "https://mihirraj.dev",
+    "sameAs": [
+      "https://www.linkedin.com/in/mihirraj779/",
+      "https://github.com/mihiraj779"
+    ],
+    "knowsAbout": ["Software Engineering", "Full Stack Development", "Microservices", "React", "Python", "FastAPI"],
+    "telephone": "+91-7488633198",
+    "email": "mihirraj779@gmail.com"
+  }
+  </script>
+</head>
+
 <body>
   <noscript>You need to enable JavaScript to run this app.</noscript>
   <div id="root"></div>
+  
+  <!-- Performance monitoring -->
+  <script>
+    // Simple performance monitoring
+    window.addEventListener('load', function() {
+      if ('performance' in window) {
+        const loadTime = performance.timing.loadEventEnd - performance.timing.navigationStart;
+        console.log('Page loaded in:', loadTime + 'ms');
+      }
+    });
+  </script>
 </body>
 
 </html>

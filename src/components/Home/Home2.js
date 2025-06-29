@@ -15,8 +15,9 @@ function Home2() {
               LET ME <span className="purple"> INTRODUCE </span> MYSELF
             </h1>
             <p className="home-about-body">
-              Have been programming for 4 years, and I try to convince myself
-              that it was the right decision. Anyways … 🤷‍♂️
+              I'm an Associate Software Engineer with expertise in building
+              scalable microservices and full-stack applications across diverse
+              domains. 🚀
               <br />
               <br />
               Proficient in
@@ -25,21 +26,32 @@ function Home2() {
               </i>{" "}
               and fluent in languages like
               <i>
-                <b className="purple"> C, C++, and JavaScript</b>
+                <b className="purple"> Python, C++, and JavaScript</b>
               </i>
               <br />
               <br />
-              Hands-on experience in building
+              Experienced in building
               <i>
-                <b className="purple"> web applications </b>{" "}
+                <b className="purple"> microservices and web applications </b>{" "}
               </i>{" "}
-              with modern tech stacks, such as{" "}
+              with modern tech stacks, including{" "}
               <i>
                 {" "}
-                <b className="purple">React and Redux </b>{" "}
+                <b className="purple">
+                  FastAPI, React, Next.js, and GraphQL{" "}
+                </b>{" "}
               </i>
               <br />
               <br />
+              Full-stack developer with hands-on experience in
+              <i>
+                <b className="purple"> FastAPI </b>
+              </i>
+              and
+              <i>
+                <b className="purple"> React </b>
+              </i>
+              , specializing in backend development
             </p>
           </Col>
           <Col md={4} className="myAvtar">
