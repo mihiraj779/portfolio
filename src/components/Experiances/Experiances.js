@@ -1,89 +1,144 @@
 import React from "react";
-import { Container, Row, Col } from "react-bootstrap";
+import { Container } from "react-bootstrap";
 import ExperianceCard from "./ExperianceCards";
 import Particle from "../Particle";
 import Honeywell from "../../Assets/Experiances/hon.png";
 import AZ from "../../Assets/Experiances/AZ.png";
 import SWG from "../../Assets/Experiances/SWG.png";
 import sam from "../../Assets/Experiances/sam.png";
+import Mareana from "../../Assets/Experiances/mareana.png";
+import NamasteCredit from "../../Assets/Experiances/namaste_credit.jpg";
+import Bidaal from "../../Assets/Experiances/bidaal.png";
 
+const WORK = [
+  {
+    imgPath: Mareana,
+    role: "Software Engineer",
+    company: "Mareana Inc.",
+    location: "Bengaluru",
+    period: "Oct 2024 – Present",
+    current: true,
+    projects: [
+      {
+        name: "Electronic Batch Record (eBRx)",
+        stack: ["FastAPI", "WebSockets", "PostgreSQL", "Redis"],
+        points: [
+          "Architected and led backend development of a metadata-driven rule engine powering enterprise Electronic Batch Records, replacing paper-based documentation and cutting record preparation time by 35% through dynamic form generation, validations, calculations, and workflow automation.",
+          "Engineered real-time collaborative editing using WebSockets with role-based record locking, live synchronization, and conflict resolution, eliminating version-conflict rework across concurrent manufacturing teams.",
+          "Designed resilient auto-save, recovery, and persistence mechanisms alongside RBAC and cross-record business logic; drove unit/integration test coverage via SonarQube to 85%, reducing production defects and manual QA effort by 25%.",
+        ],
+      },
+      {
+        name: "Batch Release Module – Agentic AI & Manufacturing Intelligence",
+        stack: ["FastAPI", "AWS SQS", "PostgreSQL", "AI Agents"],
+        points: [
+          "Designed an AI-powered agentic rule-generation framework to translate business requirements into configurable QC validation rules, automating rule authoring and reducing manual configuration effort.",
+          "Developed specialized document intelligence agents for null-value detection, strikeout identification, range validation, and margin-note extraction, automating document-level QC checks and improving batch compliance verification.",
+          "Architected an event-driven multi-agent orchestration pipeline using FastAPI microservices and AWS SQS to coordinate agent execution, rule evaluation, signature verification, and multi-stage batch certification workflows, reducing manual quality-check effort by 40%.",
+          "Implemented requirement-rule traceability, reviewer notifications, and exception-resolution workflows, accelerating exception resolution by 30% and reducing batch certification turnaround time by 20%.",
+        ],
+      },
+    ],
+  },
+  {
+    imgPath: NamasteCredit,
+    role: "Software Engineer",
+    company: "Namaste Credit",
+    location: "Bengaluru",
+    period: "Jun 2024 – Jul 2024",
+    stack: ["Next.js", "GraphQL", "AWS S3"],
+    points: [
+      "Contributed to the Credit Analysis Memorandum platform for banks to assess loan proposals, incorporating risk and insurance evaluations.",
+      "Developed insurance modules in Next.js, capturing nominee details for both general and life insurance with support for online/offline modes.",
+      "Designed and implemented GraphQL APIs for CRUD operations and deviation handling, including multi-level officer approvals and rejections.",
+      "Integrated AWS S3 for secure storage of insurance and deviation data, enabling dynamic loan approval based on penetration scoring.",
+    ],
+  },
+  {
+    imgPath: Bidaal,
+    role: "Software Developer Intern",
+    company: "Bidaal",
+    location: "Remote",
+    period: "Feb 2024 – May 2024",
+    stack: ["NestJS", "Next.js", "HTML Canvas", "MySQL"],
+    points: [
+      "Built an industrial annotation platform using HTML Canvas and NestJS for real-time identification and tracking of safety violations across live camera feeds.",
+      "Revamped the company's website using Next.js and React, adding dynamic video controls for camera switching and playback speed management.",
+      "Designed backend services with MySQL to securely map camera streams to users via unique IDs, enhancing data access control.",
+      "Implemented a caching mechanism to prefetch adjacent pages, reducing server load and improving application responsiveness.",
+    ],
+  },
+  {
+    imgPath: Honeywell,
+    role: "Software Engineer Intern",
+    company: "Honeywell International Inc.",
+    location: "Bengaluru",
+    period: "May 2023 – Jul 2023",
+    stack: ["React", "Localytics", "Data Visualization"],
+    points: [
+      "Built an 8-page React interface for a SaaS supply chain portal serving 1000+ European distributors, improving compliance monitoring through interactive dashboards.",
+      "Upgraded the supply chain dashboard with dynamic charts and time-series graphs to visualize product compliance status over time.",
+      "Optimized transaction and transloading workflows by integrating five advanced filtering options with detailed product-level attributes.",
+      "Integrated Localytics for A/B testing and behavioral analytics, enabling teams to monitor user engagement and optimize portal performance.",
+    ],
+  },
+];
 
+const LEADERSHIP = [
+  {
+    imgPath: AZ,
+    role: "Mentor",
+    company: "AlgoZenith",
+    points: [
+      "Mentored 500+ students in Data Structures and Algorithms, providing conceptual support and career guidance, and conducted guest sessions on technical interviews.",
+      "Tested and verified solutions for 100+ questions on the mock test platform during its beta phase.",
+    ],
+  },
+  {
+    imgPath: SWG,
+    role: "Academic Mentor",
+    company: "Student Welfare Group, IIT Kharagpur",
+    points: [
+      "Go-to mentor for five freshmen on academic and personal fronts within the campus.",
+      "Led 500+ first-year students in Programming and Data Structures doubt sessions covering arrays, pointers, structures, and linked lists in C.",
+    ],
+  },
+  {
+    imgPath: sam,
+    role: "Associate Member",
+    company: "Samudra Manthan, IIT Kharagpur",
+    points: [
+      "Planned and executed the first hybrid Samudramanthan, achieving a 25% YoY increase in participation through a comprehensive publicity plan.",
+      "Coordinated 23 associates and managed logistics budget across 8+ events, including arrangements for guest speakers.",
+    ],
+  },
+];
 
 function Experiances() {
   return (
     <Container fluid className="project-section">
       <Particle />
-      <Container>
-        {/* <h1 className="project-heading">
-          My Recent <strong className="purple">Works </strong>
+      <Container className="exp-container">
+        <h1 className="project-heading">
+          Work <strong className="purple">Experience</strong>
         </h1>
-        <p style={{ color: "white" }}>
-          Here are a few projects I've worked on recently.
-        </p> */}
-        <Row style={{ justifyContent: "center", paddingBottom: "10px" }}>
-          <Col md={12} className="project-card">
-            <ExperianceCard
-              imgPath="https://media.licdn.com/dms/image/v2/D4E0BAQF-VgctdgoSHg/company-logo_200_200/B4EZXYNcRrHMAQ-/0/1743089157542/mareana_logo?e=1756944000&v=beta&t=NxtMmIWl2c6lIMt8JmSS4oB_kvNYd4OJC2m5_xSAevI"
-              isBlog={false}
-              title="Mareana Inc., Bengaluru | Associate Software Engineer"
-              description="Oct 24 - Present: Leading development of critical microservices for pharmaceutical manufacturing. Built a FastAPI microservice for batch release management, enabling users to manage requirements and rules with alerting and role-based access control. Implemented endpoints for requirements, rules, and molecule-site mappings with user-defined manual/automated classification. Developed Complaint Signal Detection system to identify critical signals in high-volume complaint datasets through AI and manual rules. Redesigned Genealogy System using yWorks for hierarchical data visualization, enabling end-to-end traceability from raw materials to finished goods. Created Adaptation System with PID-based simulation using Python and Kafka, received Spot Award for rapid delivery."
-            />
-          </Col>
+        <p className="exp-subtitle">
+          From React dashboards to agentic AI pipelines in production.
+        </p>
+        <div className="timeline">
+          {WORK.map((item) => (
+            <ExperianceCard key={item.company} {...item} />
+          ))}
+        </div>
 
-          <Col md={12} className="project-card">
-            <ExperianceCard
-              imgPath="https://media.licdn.com/dms/image/v2/D560BAQGWZJW-LxoXFQ/company-logo_200_200/B56ZakDEy_HUAM-/0/1746508992838/namaste_credit_logo?e=1756944000&v=beta&t=kY2d-hvCVhw17zY7z4YzQ_4_BDkvUGsUI9euDxYcLOI"
-              isBlog={false}
-              title="Namaste Credit, Bengaluru | Software Engineer"
-              description="Jun 24 - Jul 24: Contributed to the Credit Analysis Memorandum platform for banks to assess loan proposals, incorporating risk and insurance evaluations. Developed insurance modules in Next.js, capturing nominee details for both general and life insurance with support for online/offline modes. Designed and implemented GraphQL APIs for CRUD operations and deviation handling, including multi-level officer approvals and rejections. Integrated AWS S3 for secure storage of insurance and deviation data, enabling dynamic loan approval based on penetration scoring."
-            />
-          </Col>
-
-          <Col md={12} className="project-card">
-            <ExperianceCard
-              imgPath="https://media.licdn.com/dms/image/v2/C560BAQFW-aAZ4mGwIg/company-logo_200_200/company-logo_200_200/0/1630662614792?e=1756944000&v=beta&t=ks3hOHVYrsr2E1CdBm6IjB1FHKyYxHamQQy1NXM9i-I"
-              isBlog={false}
-              title="Bidaal, Bengaluru | Software Developer Intern"
-              description="Feb 24 - May 24: Enhanced the Bidaal camera lens system for improving efficiency, safety, and compliance in industrial environments. Developed an interactive drawing and annotation tool using HTML Canvas to mark and highlight safety violations on live industrial camera feeds. Revamped company's website using Next.js and React, adding dynamic video controls for camera switching and playback speed management. Engineered a Nest.js backend with MySQL to securely map camera streams to users via unique IDs, enhancing data access control. Implemented a data caching mechanism to prefetch adjacent pages, reducing server load and improving application responsiveness."
-            />
-          </Col>
-
-          <Col md={12} className="project-card">
-            <ExperianceCard
-              imgPath={Honeywell}
-              isBlog={false}
-              title="Honeywell International Inc., Bengaluru | Software Engineer Intern"
-              description="May 23 - Jul 23: Enhanced the UX and efficiency of the Tracking Portal, a SaaS-based solution used by 1000+ European tobacco distributors. Designed and implemented an 8-page React.js interface, enhancing data visibility and UX by incorporating new user-centric features. Upgraded the supply chain dashboard with dynamic charts and time-series graphs to visualize product compliance status over time. Optimized transaction and transloading workflows by integrating five advanced filtering options with detailed product-level attributes. Integrated Localytics for A/B testing and behavioral analytics, enabling teams to monitor user engagement and optimize portal performance."
-            />
-          </Col>
-
-          <Col md={12} className="project-card">
-            <ExperianceCard
-              imgPath={AZ}
-              isBlog={false}
-              title="AlgoZenith | Mentor"
-              description="Mentored students at AlgoZenith in Data Structures and Algorithms through chats, providing both conceptual support and career guidance. Actively contributed to the Ed-Tech platform's mission of revolutionizing programming education in India and beyond. Engaged with over 500 students, guiding them through their DSA journey and conducted insightful guest sessions offering valuable advice on technical rounds and interviews. Rigorously tested and verified solutions for 100+ questions on the mock test platform during beta testing phase."
-            />
-          </Col>
-
-          <Col md={12} className="project-card">
-            <ExperianceCard
-              imgPath={SWG}
-              isBlog={false}
-              title="Student Welfare Group, IIT Kharagpur | Academic Mentor"
-              description="Served as a Student Academic Mentor, becoming the go-to person for five freshmen in the junior batch, offering support on academic and personal fronts within the campus. Led over 500 first-year UG students from diverse backgrounds in PDS Doubt Sessions as a Mentor for Programming and Data Structures. Navigated through the intricacies of the C Programming language, covering fundamental concepts such as Arrays, Pointers, Structures, and Linked Lists."
-            />
-          </Col>
-
-          <Col md={12} className="project-card">
-            <ExperianceCard
-              imgPath={sam}
-              isBlog={false}
-              title="Samudra Manthan, IIT Kharagpur | Associate Member"
-              description="Actively contributed to the annual technical meet for Ocean Engineering and Naval Architecture as an Associate Member at Samudramanthan. Planned and executed the first hybrid Samudramanthan, achieving a remarkable 25% YoY increase in participation through the development of a comprehensive publicity plan. Played a crucial role in coordinating with 23 associates, efficiently managing budget for logistics across more than 8 events and coordinating arrangements for guest speakers."
-            />
-          </Col>
-        </Row>
+        <h2 className="project-heading exp-section-title">
+          Leadership & <strong className="purple">Mentoring</strong>
+        </h2>
+        <div className="timeline">
+          {LEADERSHIP.map((item) => (
+            <ExperianceCard key={item.company} {...item} />
+          ))}
+        </div>
       </Container>
     </Container>
   );

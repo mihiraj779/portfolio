@@ -10,22 +10,17 @@ import {
   SiSonarqube,
   SiAmazonaws,
   SiMysql,
-  SiGithub,
-  SiGitlab,
   SiNotion,
   SiDiscord,
   SiFigma,
   SiTableau,
-  SiNetlify,
   SiMongodb,
   SiRedis,
   SiElasticsearch,
   SiGrafana,
   SiPrometheus,
   SiKubernetes,
-  SiMicrosoftazure,
   SiBitbucket,
-  SiVercel,
   SiMicrosoftteams
 } from "react-icons/si";
 

@@ -2,6 +2,7 @@ import React, { useState, useEffect } from "react";
 
 function Pre(props) {
   const [progress, setProgress] = useState(0);
+  const [unmounted, setUnmounted] = useState(false);
 
   useEffect(() => {
     if (props.load) {
@@ -22,8 +23,13 @@ function Pre(props) {
   useEffect(() => {
     if (!props.load) {
       setProgress(100);
+      // Remove the overlay once the fade-out finishes so it can't sit over the page
+      const timer = setTimeout(() => setUnmounted(true), 600);
+      return () => clearTimeout(timer);
     }
   }, [props.load]);
+
+  if (unmounted) return null;
 
   return (
     <div 
@@ -34,7 +40,7 @@ function Pre(props) {
         <div className="preloader-logo">
           <div className="loader-pulse"></div>
           <h2 className="preloader-text">MIHIR RAJ</h2>
-          <p className="preloader-subtitle">Associate Software Engineer</p>
+          <p className="preloader-subtitle">Software Engineer</p>
         </div>
         
         <div className="preloader-progress">

@@ -1,13 +1,13 @@
 # 🚀 Mihir Raj - Modern Portfolio Website
 
-A modern, responsive portfolio website showcasing the professional journey of **Mihir Raj**, Associate Software Engineer at Mareana Inc. Built with React.js and enhanced with cutting-edge technologies and user experience features.
+A modern, responsive portfolio website showcasing the professional journey of **Mihir Raj**, Software Engineer at Mareana Inc. Built with React.js and enhanced with cutting-edge technologies and user experience features.
 
 ## 🌟 Key Highlights
 
-- **Current Role**: Associate Software Engineer at Mareana Inc.
+- **Current Role**: Software Engineer at Mareana Inc.
 - **Education**: B.Tech from IIT Kharagpur (2024) with 8.73/10 CGPA
-- **Expertise**: Full-stack development, microservices, AI/ML integration
-- **Awards**: Mrs. Sagarika Mukherjee Memorial and Vinod and Kiran Jain Best Student Award
+- **Expertise**: Scalable backend systems, event-driven microservices, agentic AI workflows
+- **Awards**: Best All-Rounder (IIT Kharagpur), Codeforces Expert (1610), Mareana Hackathon Winner 2026
 
 ## ✨ Latest Enhancements & Features
 
@@ -51,17 +51,18 @@ A modern, responsive portfolio website showcasing the professional journey of **
 
 ### 🏢 Professional Experience
 
-#### **Mareana Inc.** - Associate Software Engineer (Oct 2024 - Present)
+#### **Mareana Inc.** - Software Engineer (Oct 2024 - Present)
 
-- Developed **Batch Release Module** using FastAPI with role-based access control
-- Built **Complaint Signal Detection System** with AI-powered insights
-- Redesigned **Genealogy System** using yWorks for end-to-end traceability
-- Created **Adaptation System** with PID-based simulation (received Spot Award)
+- **Electronic Batch Record (eBRx)**: Led backend for a metadata-driven rule engine (FastAPI, WebSockets, PostgreSQL, Redis), cutting record preparation time by 35%
+- Real-time collaborative editing with role-based record locking and conflict resolution
+- Raised test coverage to 85% via SonarQube, reducing defects and manual QA effort by 25%
+- **Batch Release Module**: Agentic AI rule-generation framework and document intelligence agents
+- Event-driven multi-agent orchestration with FastAPI and AWS SQS, reducing manual QC effort by 40%
 
 #### **Previous Experience**
 
 - **Namaste Credit** - Software Engineer (Jun-Jul 2024)
-- **Bidaal** - Software Developer Intern (Feb-May 2024)
+- **Bidaal** - Software Developer Intern, Remote (Feb-May 2024)
 - **Honeywell International** - Software Engineer Intern (May-Jul 2023)
 
 ### 🎯 Modern Development Tools
@@ -92,10 +93,10 @@ A modern, responsive portfolio website showcasing the professional journey of **
 
 ### 🏆 Awards & Achievements
 
-- **Mrs. Sagarika Mukherjee Memorial and Vinod and Kiran Jain Best Student Award** - IIT Kharagpur
-- **Mathematics Olympiad International Rank 104** - Top 30 in Chanakya Fellowship
-- **Academic Excellence** - 8.73/10 CGPA at IIT Kharagpur
-- **National Cyber Olympiad Rank 69** - Among 1.2M+ participants
+- **Mareana Awards** - Two-time Spot Award, Impact Maker Team Award (eBRx), Ace Alliance Team Award (Batch Release), Hackathon Winner 2026
+- **Codeforces Expert** (Max Rating 1610), Global Rank 587 in Round #897; CodeChef Global Rank 73 (June Lunchtime)
+- **Best All-Rounder Award, IIT Kharagpur** - plus Mrs. Sagarika Mukherjee Memorial Prize and Vinod & Kiran Jain (1970 Batch) Award
+- **International Mathematics Olympiad Rank 104** - Chanakya Fellowship & Ritesh Ranjan Memorial Scholarship
 
 ## 🚀 Getting Started
 
@@ -200,6 +201,6 @@ This project is open source and available under the [MIT License](LICENSE).
 
 ---
 
-**Built with ❤️ by Mihir Raj** | Associate Software Engineer at Mareana Inc.
+**Built with ❤️ by Mihir Raj** | Software Engineer at Mareana Inc.
 
 _"Driven by creativity, fueled by coffee."_

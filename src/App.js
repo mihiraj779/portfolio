@@ -15,6 +15,9 @@ import {
   Navigate
 } from "react-router-dom";
 import ScrollToTop from "./components/ScrollToTop";
+import ScrollProgress from "./components/ScrollProgress";
+import CursorGlow from "./components/CursorGlow";
+import CommandPalette from "./components/CommandPalette";
 import "./style.css";
 import "./App.css";
 import "bootstrap/dist/css/bootstrap.min.css";
@@ -34,6 +37,9 @@ function App() {
     <Router>
       <Preloader load={load} />
       <div className="App" id={load ? "no-scroll" : "scroll"}>
+        <ScrollProgress />
+        <CursorGlow />
+        <CommandPalette />
         <Navbar />
         <ScrollToTop />
         <Routes>

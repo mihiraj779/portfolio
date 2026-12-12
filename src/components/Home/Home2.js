@@ -15,43 +15,46 @@ function Home2() {
               LET ME <span className="purple"> INTRODUCE </span> MYSELF
             </h1>
             <p className="home-about-body">
-              I'm an Associate Software Engineer with expertise in building
-              scalable microservices and full-stack applications across diverse
-              domains. 🚀
+              I'm a Software Engineer with 2.5+ years of experience building
+              scalable backend systems, distributed microservices, and
+              AI-powered enterprise automation. 🚀
               <br />
               <br />
-              Proficient in
+              I design
               <i>
-                <b className="purple"> Data Structures and Algorithms </b>{" "}
-              </i>{" "}
-              and fluent in languages like
-              <i>
-                <b className="purple"> Python, C++, and JavaScript</b>
-              </i>
-              <br />
-              <br />
-              Experienced in building
-              <i>
-                <b className="purple"> microservices and web applications </b>{" "}
-              </i>{" "}
-              with modern tech stacks, including{" "}
-              <i>
-                {" "}
                 <b className="purple">
-                  FastAPI, React, Next.js, and GraphQL{" "}
-                </b>{" "}
-              </i>
-              <br />
-              <br />
-              Full-stack developer with hands-on experience in
-              <i>
-                <b className="purple"> FastAPI </b>
+                  {" "}
+                  event-driven architectures, agentic AI workflows{" "}
+                </b>
               </i>
               and
               <i>
-                <b className="purple"> React </b>
+                <b className="purple"> production-grade APIs </b>
               </i>
-              , specializing in backend development
+              using
+              <i>
+                <b className="purple"> Python, FastAPI, AWS, PostgreSQL and Redis</b>
+              </i>
+              <br />
+              <br />
+              Strong focus on
+              <i>
+                <b className="purple">
+                  {" "}
+                  system reliability, performance optimization{" "}
+                </b>
+              </i>
+              and engineering quality
+              <br />
+              <br />
+              <i>
+                <b className="purple">Codeforces Expert (1610) </b>
+              </i>
+              and
+              <i>
+                <b className="purple"> Best All-Rounder </b>
+              </i>
+              from IIT Kharagpur
             </p>
           </Col>
           <Col md={4} className="myAvtar">

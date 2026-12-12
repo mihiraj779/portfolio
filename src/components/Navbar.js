@@ -3,19 +3,17 @@ import Navbar from "react-bootstrap/Navbar";
 import Nav from "react-bootstrap/Nav";
 import Container from "react-bootstrap/Container";
 import logo from "../Assets/Mihir.png";
-import Button from "react-bootstrap/Button";
 import { Link, useLocation } from "react-router-dom";
-import { CgAwards } from "react-icons/cg";
-import { ImBlog } from "react-icons/im";
 import { GiAchievement } from "react-icons/gi";
 import {
-  AiFillStar,
+  AiOutlineSearch,
   AiOutlineHome,
   AiOutlineFundProjectionScreen,
   AiOutlineUser,
 } from "react-icons/ai";
 import { MdOutlineWorkHistory } from "react-icons/md";
 import { CgFileDocument } from "react-icons/cg";
+import { openCommandPalette, isMac } from "./CommandPalette";
 
 function NavBar() {
   const [expand, updateExpanded] = useState(false);
@@ -23,13 +21,12 @@ function NavBar() {
   const [activeSection, setActiveSection] = useState("home");
   const location = useLocation();
 
-  function scrollHandler() {
-    if (window.scrollY >= 20) {
-      updateNavbar(true);
-    } else {
-      updateNavbar(false);
-    }
-  }
+  useEffect(() => {
+    const scrollHandler = () => updateNavbar(window.scrollY >= 20);
+    scrollHandler();
+    window.addEventListener("scroll", scrollHandler, { passive: true });
+    return () => window.removeEventListener("scroll", scrollHandler);
+  }, []);
 
   // Smooth scroll to section within home page
   const scrollToSection = (sectionId) => {
@@ -69,8 +66,6 @@ function NavBar() {
       return () => window.removeEventListener("scroll", handleScroll);
     }
   }, [location.pathname]);
-
-  window.addEventListener("scroll", scrollHandler);
 
   return (
     <Navbar
@@ -168,17 +163,20 @@ function NavBar() {
               </Nav.Link>
             </Nav.Item>
 
-            {/* Quick Navigation Dropdown for Home Page */}
-            {location.pathname === "/" && (
-              <Nav.Item className="d-none d-md-block">
-                <Nav.Link
-                  onClick={() => scrollToSection("about-section")}
-                  style={{ cursor: "pointer", opacity: 0.8 }}
-                >
-                  Quick Nav ↓
-                </Nav.Link>
-              </Nav.Item>
-            )}
+            <Nav.Item>
+              <button
+                type="button"
+                className="nav-cmdk"
+                onClick={() => {
+                  updateExpanded(false);
+                  openCommandPalette();
+                }}
+                aria-label="Open command palette"
+              >
+                <AiOutlineSearch />
+                <kbd>{isMac ? "⌘" : "Ctrl"} K</kbd>
+              </button>
+            </Nav.Item>
           </Nav>
         </Navbar.Collapse>
       </Container>

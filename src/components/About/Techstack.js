@@ -5,13 +5,12 @@ import {
   DiJavascript1,
   DiReact,
   DiNodejs,
-  DiMongodb,
   DiPython,
   DiGit,
-  DiBootstrap,
-  DiHtml5,
   DiMysql,
-  DiRedis
+  DiRedis,
+  DiJava,
+  DiPostgresql
 } from "react-icons/di";
 import {
   SiTypescript,
@@ -23,26 +22,16 @@ import {
   SiApachekafka,
   SiFlask,
   SiExpress,
-  SiTensorflow,
-  SiPytorch,
   SiKubernetes,
-  SiTailwindcss,
-  SiVite,
-  SiPrisma,
-  SiSupabase,
-  SiVercel,
-  SiFirebase,
-  SiMicrosoftazure,
-  SiGooglecloud,
   SiElasticsearch,
-  SiRabbitmq,
-  SiNestjs,
-  SiStorybook,
-  SiJest,
-  SiCypress,
-  SiSocketdotio
+  SiDocker,
+  SiJenkins,
+  SiMui,
+  SiAmazonsqs,
+  SiGithub
 } from "react-icons/si";
-import { TbBrandGolang } from "react-icons/tb";
+import { BsRobot, BsStars, BsCursorFill } from "react-icons/bs";
+import { TbBrain } from "react-icons/tb";
 
 function Techstack() {
   const [activeCategory, setActiveCategory] = useState("languages");
@@ -51,9 +40,9 @@ function Techstack() {
     { key: "languages", label: "Languages" },
     { key: "backend", label: "Backend" },
     { key: "frontend", label: "Frontend" },
-    { key: "database", label: "Database" },
+    { key: "database", label: "Databases & Messaging" },
     { key: "cloud", label: "Cloud & DevOps" },
-    { key: "aiml", label: "AI/ML" }
+    { key: "aiml", label: "AI & GenAI" }
   ];
 
   return (
@@ -104,16 +93,20 @@ function Techstack() {
                 <p style={{ fontSize: "14px", marginTop: "10px", color: "#c770f0" }}>Python</p>
               </Col>
               <Col xs={4} md={2} className="tech-icons">
+                <DiJava />
+                <p style={{ fontSize: "14px", marginTop: "10px", color: "#c770f0" }}>Java</p>
+              </Col>
+              <Col xs={4} md={2} className="tech-icons">
+                <CgCPlusPlus />
+                <p style={{ fontSize: "14px", marginTop: "10px", color: "#c770f0" }}>C/C++</p>
+              </Col>
+              <Col xs={4} md={2} className="tech-icons">
                 <DiJavascript1 />
                 <p style={{ fontSize: "14px", marginTop: "10px", color: "#c770f0" }}>JavaScript</p>
               </Col>
               <Col xs={4} md={2} className="tech-icons">
                 <SiTypescript />
                 <p style={{ fontSize: "14px", marginTop: "10px", color: "#c770f0" }}>TypeScript</p>
-              </Col>
-              <Col xs={4} md={2} className="tech-icons">
-                <CgCPlusPlus />
-                <p style={{ fontSize: "14px", marginTop: "10px", color: "#c770f0" }}>C++</p>
               </Col>
             </Row>
         )}
@@ -126,13 +119,17 @@ function Techstack() {
                 <p style={{ fontSize: "14px", marginTop: "10px", color: "#c770f0" }}>FastAPI</p>
               </Col>
               <Col xs={4} md={2} className="tech-icons">
+                <DiNodejs />
+                <p style={{ fontSize: "14px", marginTop: "10px", color: "#c770f0" }}>Node.js</p>
+              </Col>
+              <Col xs={4} md={2} className="tech-icons">
+                <SiExpress />
+                <p style={{ fontSize: "14px", marginTop: "10px", color: "#c770f0" }}>Express.js</p>
+              </Col>
+              <Col xs={4} md={2} className="tech-icons">
                 <SiFlask />
                 <p style={{ fontSize: "14px", marginTop: "10px", color: "#c770f0" }}>Flask</p>
               </Col>
-              <Col xs={4} md={2} className="tech-icons">
-                <DiNodejs />
-                <p style={{ fontSize: "14px", marginTop: "10px", color: "#c770f0" }}>Node.js</p>
-              </Col>              
               <Col xs={4} md={2} className="tech-icons">
                 <SiGraphql />
                 <p style={{ fontSize: "14px", marginTop: "10px", color: "#c770f0" }}>GraphQL</p>
@@ -152,34 +149,42 @@ function Techstack() {
                 <p style={{ fontSize: "14px", marginTop: "10px", color: "#c770f0" }}>Redux</p>
               </Col>
               <Col xs={4} md={2} className="tech-icons">
-                <DiBootstrap />
-                <p style={{ fontSize: "14px", marginTop: "10px", color: "#c770f0" }}>Bootstrap</p>
+                <SiNextdotjs />
+                <p style={{ fontSize: "14px", marginTop: "10px", color: "#c770f0" }}>Next.js</p>
               </Col>
               <Col xs={4} md={2} className="tech-icons">
-                <DiHtml5 />
-                <p style={{ fontSize: "14px", marginTop: "10px", color: "#c770f0" }}>HTML5</p>
+                <SiMui />
+                <p style={{ fontSize: "14px", marginTop: "10px", color: "#c770f0" }}>Material UI</p>
               </Col>
             </Row>
         )}
 
-        {/* Database & Storage */}
+        {/* Databases & Messaging */}
         {activeCategory === "database" && (
             <Row style={{ justifyContent: "center", paddingBottom: "30px" }}>
               <Col xs={4} md={2} className="tech-icons">
-                <DiMysql />
-                <p style={{ fontSize: "14px", marginTop: "10px", color: "#c770f0" }}>MySQL</p>
-              </Col>
-              <Col xs={4} md={2} className="tech-icons">
-                <DiMongodb />
-                <p style={{ fontSize: "14px", marginTop: "10px", color: "#c770f0" }}>MongoDB</p>
+                <DiPostgresql />
+                <p style={{ fontSize: "14px", marginTop: "10px", color: "#c770f0" }}>PostgreSQL</p>
               </Col>
               <Col xs={4} md={2} className="tech-icons">
                 <DiRedis />
                 <p style={{ fontSize: "14px", marginTop: "10px", color: "#c770f0" }}>Redis</p>
               </Col>
               <Col xs={4} md={2} className="tech-icons">
+                <SiApachekafka />
+                <p style={{ fontSize: "14px", marginTop: "10px", color: "#c770f0" }}>Kafka</p>
+              </Col>
+              <Col xs={4} md={2} className="tech-icons">
+                <SiAmazonsqs />
+                <p style={{ fontSize: "14px", marginTop: "10px", color: "#c770f0" }}>AWS SQS</p>
+              </Col>
+              <Col xs={4} md={2} className="tech-icons">
                 <SiElasticsearch />
                 <p style={{ fontSize: "14px", marginTop: "10px", color: "#c770f0" }}>Elasticsearch</p>
+              </Col>
+              <Col xs={4} md={2} className="tech-icons">
+                <DiMysql />
+                <p style={{ fontSize: "14px", marginTop: "10px", color: "#c770f0" }}>MySQL</p>
               </Col>
             </Row>
         )}
@@ -192,12 +197,16 @@ function Techstack() {
                 <p style={{ fontSize: "14px", marginTop: "10px", color: "#c770f0" }}>AWS</p>
               </Col>
               <Col xs={4} md={2} className="tech-icons">
-                <SiMicrosoftazure />
-                <p style={{ fontSize: "14px", marginTop: "10px", color: "#c770f0" }}>Azure</p>
+                <SiDocker />
+                <p style={{ fontSize: "14px", marginTop: "10px", color: "#c770f0" }}>Docker</p>
               </Col>
               <Col xs={4} md={2} className="tech-icons">
                 <SiKubernetes />
                 <p style={{ fontSize: "14px", marginTop: "10px", color: "#c770f0" }}>Kubernetes</p>
+              </Col>
+              <Col xs={4} md={2} className="tech-icons">
+                <SiJenkins />
+                <p style={{ fontSize: "14px", marginTop: "10px", color: "#c770f0" }}>Jenkins</p>
               </Col>
               <Col xs={4} md={2} className="tech-icons">
                 <DiGit />
@@ -206,20 +215,28 @@ function Techstack() {
             </Row>
         )}
 
-        {/* AI/ML & Data Processing */}
+        {/* AI & GenAI */}
         {activeCategory === "aiml" && (
             <Row style={{ justifyContent: "center", paddingBottom: "30px" }}>
               <Col xs={4} md={2} className="tech-icons">
-                <SiApachekafka />
-                <p style={{ fontSize: "14px", marginTop: "10px", color: "#c770f0" }}>Kafka</p>
+                <BsRobot />
+                <p style={{ fontSize: "14px", marginTop: "10px", color: "#c770f0" }}>Agentic AI</p>
               </Col>
               <Col xs={4} md={2} className="tech-icons">
-                <SiRabbitmq />
-                <p style={{ fontSize: "14px", marginTop: "10px", color: "#c770f0" }}>RabbitMQ</p>
+                <TbBrain />
+                <p style={{ fontSize: "14px", marginTop: "10px", color: "#c770f0" }}>LLM Integration</p>
               </Col>
               <Col xs={4} md={2} className="tech-icons">
-                <SiJest />
-                <p style={{ fontSize: "14px", marginTop: "10px", color: "#c770f0" }}>Jest</p>
+                <BsStars />
+                <p style={{ fontSize: "14px", marginTop: "10px", color: "#c770f0" }}>Claude</p>
+              </Col>
+              <Col xs={4} md={2} className="tech-icons">
+                <SiGithub />
+                <p style={{ fontSize: "14px", marginTop: "10px", color: "#c770f0" }}>GitHub Copilot</p>
+              </Col>
+              <Col xs={4} md={2} className="tech-icons">
+                <BsCursorFill />
+                <p style={{ fontSize: "14px", marginTop: "10px", color: "#c770f0" }}>Cursor</p>
               </Col>
             </Row>
         )}
